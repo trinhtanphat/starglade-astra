@@ -1,0 +1,23 @@
+# Starglade
+
+[![Sola and Vesk clash above Aster Reach](./starglade.jpg)](https://kevintngo.github.io/starglade-astra/)
+
+**[Play Starglade in your browser](https://kevintngo.github.io/starglade-astra/)**
+
+Choose one of ten Pilots and fight for the sky city of Aster Reach. Push three lanes, take down the pylons and break the enemy orrery. Each 5v5 match runs on your device with four allied bots and five opponents.
+
+## Getting started
+
+Open **Play**, pick a Pilot and preview their skills. Choose a position and bot difficulty, then select **Start match**. The game supports desktop, portrait and landscape layouts in browsers with WebGL 2.
+
+| Action | Desktop | Touch |
+| --- | --- | --- |
+| Move | Right-click the ground | Drag the left stick |
+| Attack | Right-click a target | Tap or aim the attack button |
+| Cast | Hold Q, W, E or R, aim and release | Drag a skill and release |
+| Shop | Press P | Tap your gold |
+| Pause | Press Esc | Tap pause |
+
+This repository hosts the browser release built with Three.js. The game plays music and voice lines after you interact with it. For offline play, use **Save** in the game settings.
+
+[Third-party notices](./third-party.txt) · [Source Sans 3 license](./art/deck/fonts/source-sans-3-OFL.txt) · [Spectral license](./art/deck/fonts/spectral-OFL.txt)
