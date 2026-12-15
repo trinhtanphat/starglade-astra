@@ -4,7 +4,7 @@
 
 **[Play Starglade in your browser](https://kevintngo.github.io/starglade-astra/)**
 
-Choose one of ten Pilots and fight for the sky city of Aster Reach. Push three lanes, take down the pylons and break the enemy orrery. Each 5v5 match runs on your device with four allied bots and five opponents.
+Choose one of twenty Pilots and fight for the sky city of Aster Reach. Push three lanes, take down the pylons and break the enemy orrery. Each 5v5 match runs on your device with four allied bots and five opponents.
 
 ## Getting started
 
