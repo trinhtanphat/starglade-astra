@@ -39,3 +39,153 @@
 @media(max-aspect-ratio:10/11) and (max-height:610px){
   #launch .pick-list{grid-template-rows:auto;grid-template-columns:repeat(20,minmax(46px,1fr))}
 }
+
+/* Level collection selector */
+#launch .pick-arena {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px;
+  flex: none;
+  border-radius: 25px;
+  border: 1px solid #f5d39673;
+  background: #081a2cbb;
+  box-shadow: 0 3px 14px #03152836;
+}
+#launch .pick-arena :is(button, select) {
+  font: 600 clamp(12px, 1vw, 16px)/1.1 var(--sans, sans-serif);
+  letter-spacing: 0.005em;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px clamp(11px, 1.2vw, 21px);
+  cursor: pointer;
+  border-radius: 24px;
+  white-space: nowrap;
+  background: none;
+  color: #dddfe0;
+  border: 0;
+}
+#launch .pick-arena svg {
+  height: 1.35em;
+  width: 1.35em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+#launch .pick-arena button:hover {
+  background: #f5d18d21;
+  color: white;
+}
+#launch .pick-arena button[aria-pressed='true'] {
+  color: #0b2234;
+  background: linear-gradient(#ffe9af, #e8bc72);
+}
+#launch .palma .pick-arena button[aria-pressed='true'] {
+  background: linear-gradient(#dcfff1, #71e1d6);
+}
+#launch .pick-arena select {
+  display: none;
+}
+#launch .palma .sky-distant:before {
+  background: url(../art/palma/terrace.webp) center / cover;
+  filter: blur(3px);
+  transform: scale(1.02);
+}
+#launch .palma .sky-distant:after {
+  background:
+    linear-gradient(#051c32df, #07263626 25% 68%, #04172ee6),
+    linear-gradient(90deg, #041e38c9, #12394a33 36%, #041b32a3 61%, #05182feb 90%);
+}
+#launch .palma .pick-name p {
+  color: #89f4e0;
+}
+@media (max-width: 990px), (max-height: 555px) {
+  #launch .pick-head h2 span {
+    display: none;
+  }
+  #launch .pick-arena button {
+    padding: 6px 10px;
+    gap: 5px;
+  }
+  #launch .pick-head {
+    gap: 9px;
+  }
+}
+@media (max-width: 760px) {
+  #launch .pick-head h2 {
+    display: none;
+  }
+  #launch .pick-arena button {
+    display: none;
+  }
+  #launch .pick-arena {
+    padding: 0;
+    background: #0a2038;
+  }
+  #launch .pick-arena select {
+    display: block;
+    color: #ffe2a9;
+    padding: 7px 6px;
+    width: 121px;
+    font-size: 12px;
+  }
+  #launch .palma .pick-arena select {
+    color: #9bf7e3;
+  }
+}
+@media (max-width: 420px) {
+  #launch .pick-head {
+    gap: 4px;
+  }
+  #launch .pick-arena select {
+    width: 102px;
+    padding: 7px 1px;
+  }
+  #launch .pick-mini .pick-trigger {
+    padding-inline: 4px;
+    max-width: 92px;
+  }
+}
+@media (max-width: 760px) {
+  #launch .pick-arena {
+    position: relative;
+  }
+  #launch .pick-arena:after {
+    content: '';
+    position: absolute;
+    right: 9px;
+    top: 36%;
+    width: 6px;
+    height: 6px;
+    border-right: 1.6px solid currentColor;
+    border-bottom: 1.6px solid currentColor;
+    transform: rotate(45deg);
+    pointer-events: none;
+  }
+  #launch .pick-arena select {
+    appearance: none;
+    padding-left: 7px;
+    padding-right: 18px;
+  }
+  #launch .pick-arena select option {
+    background: #0a2038;
+    color: white;
+  }
+}
+@media (min-width: 385px) and (max-width: 760px) and (min-height: 747px) and (max-aspect-ratio: 10/11) {
+  #launch .pick-arena button {
+    display: flex;
+    padding: 8px 6px;
+    font-size: 12px;
+  }
+  #launch .pick-arena {
+    padding: 2px;
+  }
+  #launch .pick-arena select,
+  #launch .pick-arena:after {
+    display: none;
+  }
+}

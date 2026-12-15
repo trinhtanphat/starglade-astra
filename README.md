@@ -8,7 +8,9 @@ Choose one of twenty Pilots and fight for the sky city of Aster Reach. Push thre
 
 ## Getting started
 
-Open **Play**, pick a Pilot and preview their skills. Choose a position and bot difficulty, then select **Start match**. The game supports desktop, portrait and landscape layouts in browsers with WebGL 2.
+Open **Play** and choose **Aster Reach** or **Hotel Palma** at the top of the Pilot screen. Hotel Palma gives every Pilot a resort outfit and turns the river into a pool. Both settings share the same layout and rules. Pick a Pilot and preview their skills. Choose a position and bot difficulty, then select **Start match**. The game supports desktop, portrait and landscape layouts in browsers with WebGL 2.
+
+You can also change the setting under **Pause → Change Pilot**. Previewing another theme leaves your paused match intact. Your choice takes effect when you start a new match.
 
 | Action | Desktop | Touch |
 | --- | --- | --- |
